@@ -32,3 +32,6 @@ Add your project screenshots here.
 🎯 Objective
 
 To help identify tomato plant diseases early through AI-based detection and provide useful insights for better plant health management.
+## 📊 Project Presentation
+
+[View Project Presentation](TomatoCare_Presentation.pdf)
