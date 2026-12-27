@@ -34,4 +34,6 @@ Add your project screenshots here.
 To help identify tomato plant diseases early through AI-based detection and provide useful insights for better plant health management.
 ## 📊 Project Presentation
 
-[View Project Presentation](TomatoCare_Presentation.pdf)
+## 📊 Project Presentation
+
+[View TomatoCare Sentinel – Complete Project Presentation](TomatoCare_Sentinel_Complete_10_Slides.ppt)
